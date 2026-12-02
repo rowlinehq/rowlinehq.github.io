@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rowline Exports: scheduled Freshdesk exports to Google Sheets, on any plan</title>
+  <meta name="description" content="A Google Sheets add-on that exports your Freshdesk tickets to Google Sheets on a schedule: hourly, daily, weekly or monthly. Join the waitlist.">
+  <meta property="og:title" content="Scheduled Freshdesk exports to Google Sheets, on any plan">
+  <meta property="og:description" content="Stop exporting ticket CSVs by hand. Rowline Exports keeps a Google Sheet of your Freshdesk tickets refreshed on a schedule.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#2456d6;--accent-soft:#e8eefc">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="./"><span class="logo-mark"><span></span><span></span><span></span><span></span></span>Rowline Exports</a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="cta-sm" href="#waitlist">Join waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="badge">Google Sheets add-on for Freshdesk teams · launching early 2027</span>
+          <h1>Scheduled Freshdesk exports to Google Sheets. On any plan.</h1>
+          <p class="lead">Your ticket data, in a Google Sheet that refreshes itself: every hour, day, week or month. Build the support reports your team actually reads, without upgrading every agent's seat just to schedule an export.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#waitlist">Reserve founding price: $49/year</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <p class="fineprint">Free plan included. No card needed to join the waitlist.</p>
+        </div>
+        <div class="sheet" aria-label="Example of a Google Sheet filled by Rowline Exports">
+          <div class="sheet-bar"><i></i><i></i><i></i><b>Support – weekly tickets</b><span class="sync">Refreshed Mon 7:00 AM</span></div>
+          <table>
+            <thead><tr><th>Ticket</th><th>Status</th><th>Priority</th><th>Agent</th><th>First reply</th></tr></thead>
+            <tbody>
+              <tr><td>#48213</td><td><span class="tag">Open</span></td><td>High</td><td>Priya</td><td class="num">0h 42m</td></tr>
+              <tr><td>#48207</td><td><span class="tag">Pending</span></td><td>Medium</td><td>Rahul</td><td class="num">1h 15m</td></tr>
+              <tr><td>#48199</td><td><span class="tag">Resolved</span></td><td>Low</td><td>Meera</td><td class="num">3h 05m</td></tr>
+              <tr><td>#48188</td><td><span class="tag">Resolved</span></td><td>Urgent</td><td>Priya</td><td class="num">0h 09m</td></tr>
+              <tr class="total"><td colspan="4">Median first reply (this week)</td><td class="num">0h 58m</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <span class="eyebrow">The weekly chore</span>
+        <h2>Your support data lives in Freshdesk. Your reports live in Sheets.</h2>
+        <p class="section-lead">Leadership wants a weekly view, finance wants volumes, product wants tags. Getting it there by hand gets old fast.</p>
+        <div class="pain">
+          <div><h3>Scheduling isn't on every plan</h3><p>On some Freshdesk plans you can't schedule report exports, so someone exports by hand.</p></div>
+          <div><h3>CSV, every week</h3><p>Clone the report, export, clean the columns, paste into the team sheet, fix the formulas.</p></div>
+          <div><h3>Stale the moment it's shared</h3><p>By the time the sheet goes round, the numbers are already out of date.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <span class="eyebrow">How it works</span>
+        <h2>Pick a view. Pick a schedule. Done.</h2>
+        <p class="section-lead">Rowline Exports runs inside Google Sheets and writes ticket data into a tab you choose.</p>
+        <div class="steps">
+          <div><h3>Connect Freshdesk</h3><p>Enter your helpdesk domain and API key in the sidebar. The key is stored in your own Google account.</p></div>
+          <div><h3>Choose tickets and fields</h3><p>Filter by status, group, agent, tag or date, and pick the fields, custom fields included.</p></div>
+          <div><h3>Set the schedule</h3><p>Hourly, daily, weekly or monthly. The sheet refreshes even when it's closed.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <span class="eyebrow">What you get</span>
+        <h2>Reporting your team will actually open</h2>
+        <div class="features">
+          <div><div><h3>Monthly schedule too</h3><p>Hourly, daily, weekly and monthly refreshes, on your timezone.</p></div></div>
+          <div><div><h3>Custom fields included</h3><p>Every ticket field and custom field, flattened into readable columns.</p></div></div>
+          <div><div><h3>Append or replace</h3><p>Keep a running history for trends, or a fresh snapshot each run.</p></div></div>
+          <div><div><h3>Ready-made report tabs</h3><p>Volume by week, first-reply and resolution times, tickets by agent and tag.</p></div></div>
+          <div><div><h3>Share without seats</h3><p>Anyone with the sheet sees the numbers. No extra Freshdesk logins.</p></div></div>
+          <div><div><h3>Private by design</h3><p>Runs in your Google account and only touches the spreadsheet it's installed in.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <span class="eyebrow">Pricing</span>
+        <h2>Cheaper than upgrading every seat.</h2>
+        <p class="section-lead">Join the waitlist to reserve a plan. You pay nothing now; we'll email you a payment link at launch.</p>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <div class="price">$0</div>
+            <p class="was">Forever</p>
+            <ul>
+              <li>1 helpdesk, 1 saved export</li>
+              <li>Manual refresh</li>
+              <li>Up to 1,000 tickets per export</li>
+            </ul>
+            <a class="btn btn-ghost" href="#waitlist" data-plan="Free">Join waitlist</a>
+          </div>
+          <div class="plan featured">
+            <h3>Founding Pro</h3>
+            <div class="price">$49<small>/year</small></div>
+            <p class="was">Regular price <s>$19/month</s>. Locked for founding members.</p>
+            <ul>
+              <li>Unlimited saved exports and tickets</li>
+              <li>Hourly, daily, weekly, monthly schedules</li>
+              <li>Custom fields and ready-made report tabs</li>
+              <li>Append history or replace</li>
+            </ul>
+            <a class="btn btn-primary" href="#waitlist" data-plan="Founding Pro $49/yr">Reserve founding price</a>
+          </div>
+          <div class="plan">
+            <h3>Team</h3>
+            <div class="price">$49<small>/month</small></div>
+            <p class="was">For multi-helpdesk teams</p>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Multiple helpdesks</li>
+              <li>Conversations and satisfaction data</li>
+              <li>Priority email support</li>
+            </ul>
+            <a class="btn btn-ghost" href="#waitlist" data-plan="Team $49/mo">Join waitlist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist">
+      <div class="wrap">
+        <div class="waitlist">
+          <div>
+            <span class="eyebrow">Early access</span>
+            <h2>Reserve your spot</h2>
+            <p>Rowline Exports is in development. Join the waitlist to get early access and lock in the founding price of $49/year.</p>
+            <ul>
+              <li>No payment now</li>
+              <li>We email you only about this product's launch</li>
+              <li>Unsubscribe any time</li>
+            </ul>
+          </div>
+          <form class="wl" data-product="freshdesk" novalidate>
+            <label>Work email<input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label>
+            <div class="row">
+              <label>Your Freshdesk plan
+                <select name="tool_plan">
+                  <option>Growth</option>
+                  <option>Pro</option>
+                  <option>Enterprise</option>
+                  <option>Free</option>
+                  <option>Not sure</option>
+                </select>
+              </label>
+              <label>Plan you'd pick
+                <select name="plan">
+                  <option>Founding Pro $49/yr</option>
+                  <option>Free</option>
+                  <option>Team $49/mo</option>
+                </select>
+              </label>
+            </div>
+            <div class="row">
+              <label>Your role
+                <select name="role">
+                  <option>Support lead / manager</option>
+                  <option>Support agent</option>
+                  <option>Ops / analyst</option>
+                  <option>Founder</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label>Agents on your team
+                <select name="team_size">
+                  <option>1–5</option>
+                  <option>6–20</option>
+                  <option>21–50</option>
+                  <option>50+</option>
+                </select>
+              </label>
+            </div>
+            <label>What would you report on? (optional)<input type="text" name="notes" placeholder="e.g. weekly volume and first-reply time by agent"></label>
+            <label class="check"><input type="checkbox" name="call" value="yes"> I'm happy to do a 15-minute call to shape the product</label>
+            <div class="hp"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <button class="btn btn-primary" type="submit">Reserve my spot</button>
+            <div class="form-msg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions</h2>
+        <details><summary>Is this available now?</summary><p>Not yet. Rowline Exports is in development and planned for early 2027. Waitlist members get access first.</p></details>
+        <details><summary>Which Freshdesk plans does it work with?</summary><p>Any plan that gives you a Freshdesk API key. Scheduling is done by the add-on, so it doesn't depend on your Freshdesk plan's reporting features. We'll confirm your setup when you join.</p></details>
+        <details><summary>What permissions does it need?</summary><p>Only access to the spreadsheet it's installed in, plus a connection to Freshdesk's API using the key you enter. It can't read your other Google Drive files.</p></details>
+        <details><summary>Where is my ticket data stored?</summary><p>In your own Google Sheet. The add-on runs inside Google Apps Script under your account.</p></details>
+        <details><summary>Can I cancel?</summary><p>Yes, any time. The free plan stays free.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Rowline. Rowline Exports is an independent product and is not affiliated with, endorsed by or sponsored by Freshworks or Google. Freshdesk is a trademark of its respective owner. Google Sheets is a trademark of Google LLC.</p>
+      <p>Privacy: we collect only what you type into the waitlist form and use it only to contact you about this product.</p>
+    </div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="waitlist.js"></script>
+</body>
+</html>

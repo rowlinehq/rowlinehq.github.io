@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rowline Hours: Toggl Track hours in your invoice sheet, refreshed automatically</title>
+  <meta name="description" content="A Google Sheets add-on that pulls your Toggl Track time entries into the invoice or client sheet you already use, and keeps it refreshed. Join the waitlist.">
+  <meta property="og:title" content="Your Toggl hours, in your invoice sheet. Automatically.">
+  <meta property="og:description" content="Stop exporting CSVs every month. Rowline Hours fills your Google Sheet with Toggl Track hours and keeps it current.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="./"><span class="logo-mark"><span></span><span></span><span></span><span></span></span>Rowline Hours</a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="cta-sm" href="#waitlist">Join waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="badge">Google Sheets add-on for Toggl Track users · launching early 2027</span>
+          <h1>Your Toggl hours in your invoice sheet. Refreshed automatically.</h1>
+          <p class="lead">You already invoice from a spreadsheet. Rowline Hours fills it with your Toggl Track time entries, grouped by client and project, and keeps it current. No more monthly CSV export, copy, paste and fix.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#waitlist">Reserve founding price: $49/year</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <p class="fineprint">Free plan included. No card needed to join the waitlist.</p>
+        </div>
+        <div class="sheet" aria-label="Example of a Google Sheet filled by Rowline Hours">
+          <div class="sheet-bar"><i></i><i></i><i></i><b>Invoice – Acme Co – November</b><span class="sync">Synced 6:00 AM</span></div>
+          <table>
+            <thead><tr><th>Date</th><th>Project</th><th>Description</th><th>Hours</th><th>Amount</th></tr></thead>
+            <tbody>
+              <tr><td>Nov 03</td><td><span class="tag">Website</span></td><td>Homepage revisions</td><td class="num">3.50</td><td class="num">$420</td></tr>
+              <tr><td>Nov 05</td><td><span class="tag">Website</span></td><td>CMS setup</td><td class="num">5.25</td><td class="num">$630</td></tr>
+              <tr><td>Nov 12</td><td><span class="tag">Brand</span></td><td>Logo concepts</td><td class="num">4.00</td><td class="num">$480</td></tr>
+              <tr><td>Nov 19</td><td><span class="tag">Support</span></td><td>Monthly retainer</td><td class="num">2.75</td><td class="num">$330</td></tr>
+              <tr class="total"><td colspan="3">Total billable</td><td class="num">15.50</td><td class="num">$1,860</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <span class="eyebrow">The monthly chore</span>
+        <h2>Tracking time is easy. Getting it into your invoice isn't.</h2>
+        <p class="section-lead">Most freelancers and small agencies keep their own invoice or client-report template in Google Sheets. Every month the same steps repeat.</p>
+        <div class="pain">
+          <div><h3>Export, again</h3><p>Download a CSV from Toggl, open it, find the right date range, and hope nothing is missing.</p></div>
+          <div><h3>Copy, paste, fix</h3><p>Paste into the right columns, fix the date and duration formats, re-point the formulas that broke.</p></div>
+          <div><h3>Repeat per client</h3><p>Do it once for every client and every project. Then again next month.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <span class="eyebrow">How it works</span>
+        <h2>Set it up once. Your sheet stays current.</h2>
+        <p class="section-lead">Rowline Hours runs inside Google Sheets. Your template, rates and formulas stay exactly where they are.</p>
+        <div class="steps">
+          <div><h3>Connect Toggl Track</h3><p>Paste your Toggl API token in the sidebar. It is stored in your own Google account.</p></div>
+          <div><h3>Pick client, project and dates</h3><p>Choose a workspace, filter by client, project or billable status, and pick the target tab.</p></div>
+          <div><h3>Let it refresh</h3><p>Hours land in the same place every time, and refresh daily so the sheet is ready when you invoice.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <span class="eyebrow">What you get</span>
+        <h2>Built for people who bill by the hour</h2>
+        <div class="features">
+          <div><div><h3>Writes into your template</h3><p>Choose which columns go where. Your own formulas and formatting are never overwritten.</p></div></div>
+          <div><div><h3>Client and project summaries</h3><p>A summary tab with hours and amounts per client and project, ready for the invoice total.</p></div></div>
+          <div><div><h3>Billable-only filter</h3><p>Pull only billable entries, or everything for internal reporting.</p></div></div>
+          <div><div><h3>Daily automatic refresh</h3><p>Runs on a schedule even when the sheet is closed.</p></div></div>
+          <div><div><h3>Whole team, one sheet</h3><p>Workspace admins can pull every person's hours with a Person column.</p></div></div>
+          <div><div><h3>Private by design</h3><p>Runs in your Google account and only touches the spreadsheet it is installed in.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple pricing. Founding members lock in the lowest price.</h2>
+        <p class="section-lead">Join the waitlist to reserve a plan. You pay nothing now; we'll email you a payment link at launch.</p>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <div class="price">$0</div>
+            <p class="was">Forever</p>
+            <ul>
+              <li>1 Toggl workspace</li>
+              <li>Manual import, any date range</li>
+              <li>Up to 500 entries per import</li>
+            </ul>
+            <a class="btn btn-ghost" href="#waitlist" data-plan="Free">Join waitlist</a>
+          </div>
+          <div class="plan featured">
+            <h3>Founding Pro</h3>
+            <div class="price">$49<small>/year</small></div>
+            <p class="was">Regular price <s>$9/month</s>. Locked for founding members.</p>
+            <ul>
+              <li>Unlimited entries and workspaces</li>
+              <li>Daily automatic refresh</li>
+              <li>Client and project summary tabs</li>
+              <li>Write into your own invoice template</li>
+            </ul>
+            <a class="btn btn-primary" href="#waitlist" data-plan="Founding Pro $49/yr">Reserve founding price</a>
+          </div>
+          <div class="plan">
+            <h3>Team</h3>
+            <div class="price">$19<small>/month</small></div>
+            <p class="was">For agencies</p>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Whole-workspace import with Person column</li>
+              <li>Hourly refresh</li>
+              <li>Priority email support</li>
+            </ul>
+            <a class="btn btn-ghost" href="#waitlist" data-plan="Team $19/mo">Join waitlist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist">
+      <div class="wrap">
+        <div class="waitlist">
+          <div>
+            <span class="eyebrow">Early access</span>
+            <h2>Reserve your spot</h2>
+            <p>Rowline Hours is in development. Join the waitlist to get early access and lock in the founding price of $49/year.</p>
+            <ul>
+              <li>No payment now</li>
+              <li>We email you only about this product's launch</li>
+              <li>Unsubscribe any time</li>
+            </ul>
+          </div>
+          <form class="wl" data-product="toggl" novalidate>
+            <label>Work email<input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label>
+            <div class="row">
+              <label>You are a…
+                <select name="role">
+                  <option>Freelancer</option>
+                  <option>Agency (2–10 people)</option>
+                  <option>Agency (11+ people)</option>
+                  <option>Consultant</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label>Plan you'd pick
+                <select name="plan">
+                  <option>Founding Pro $49/yr</option>
+                  <option>Free</option>
+                  <option>Team $19/mo</option>
+                </select>
+              </label>
+            </div>
+            <label>How do you build invoices today? (optional)<input type="text" name="notes" placeholder="e.g. CSV export into a Sheets template"></label>
+            <label class="check"><input type="checkbox" name="call" value="yes"> I'm happy to do a 15-minute call to shape the product</label>
+            <div class="hp"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <button class="btn btn-primary" type="submit">Reserve my spot</button>
+            <div class="form-msg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions</h2>
+        <details><summary>Is this available now?</summary><p>Not yet. Rowline Hours is in development and planned for early 2027. Waitlist members get access first.</p></details>
+        <details><summary>What permissions does it need?</summary><p>Only access to the spreadsheet it's installed in, plus a connection to Toggl's API using a token you paste. It can't read your other Google Drive files.</p></details>
+        <details><summary>Where is my Toggl data stored?</summary><p>In your own Google Sheet. The add-on runs inside Google Apps Script under your account, and your token is kept in your Google account.</p></details>
+        <details><summary>Do I need a paid Toggl plan?</summary><p>No. It works with free Toggl Track workspaces. Billable rates and amounts need a Toggl plan that includes them.</p></details>
+        <details><summary>Can I cancel?</summary><p>Yes, any time. The free plan stays free.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Rowline. Rowline Hours is an independent product and is not affiliated with, endorsed by or sponsored by Toggl or Google. Toggl and Toggl Track are trademarks of their respective owner. Google Sheets is a trademark of Google LLC.</p>
+      <p>Privacy: we collect only what you type into the waitlist form and use it only to contact you about this product.</p>
+    </div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="waitlist.js"></script>
+</body>
+</html>
